@@ -1,3 +1,0 @@
-# Copy to local.properties (Android Studio creates that file and adds sdk.dir automatically)
-# then add your Anthropic API key:
-ANTHROPIC_API_KEY=sk-ant-your-key-here
